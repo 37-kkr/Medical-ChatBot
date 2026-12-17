@@ -39,17 +39,6 @@ Two main options:
 
 Note: Tested in Python 3.11, running on Windows 11 with a NVIDIA RTX 4090 with CUDA 12.1.
 
-### Clone repo
-
-```
-git clone https://github.com/mrdbourke/simple-local-rag.git
-```
-
-```
-cd simple-local-rag
-```
-
-
 ### Create environment
 
 ```
